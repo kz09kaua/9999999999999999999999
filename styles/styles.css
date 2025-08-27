@@ -1,0 +1,22 @@
+        .tsegundo{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+                color: blue;
+
+        }
+        p{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                font-size: 18px;
+        }
+        table,th,td,tr{
+            border: 1px solid black;
+
+        }
+        ul{
+            list-style: none;
+
+        }
+        #tPrincipal{
+             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                color: chartreuse;
+
+        }
